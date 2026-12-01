@@ -1,10 +1,10 @@
-# Laboratório de Epigenética em Oncologia
+# Laboratório de Epigenomica em Oncologia
 
 [![Focus](https://img.shields.io/badge/Research-Epigenetics%20%26%20Oncology-1f77b4?style=flat-square)](#linhas-de-pesquisa)
 [![Open Science](https://img.shields.io/badge/Open%20Science-FAIR%20Data-brightgreen?style=flat-square)](https://www.go-fair.org/fair-principles/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
 
-O **Laboratório de Epigenética em Oncologia** é um grupo de pesquisa focado no desenvolvimento de ferramentas computacionais e análises translacionais para compreender mecanismos epigenéticos no câncer. Nosso objetivo é identificar biomarcadores de diagnóstico e prognóstico por meio de bioinformática e ciência aberta.
+O **Laboratório de Epigenomica em Oncologia** é um grupo de pesquisa focado no desenvolvimento de ferramentas computacionais e análises translacionais para compreender mecanismos epigenéticos no câncer. Nosso objetivo é identificar biomarcadores de diagnóstico e prognóstico por meio de bioinformática e ciência aberta.
 
 ---
 
